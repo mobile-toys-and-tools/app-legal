@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThermOculus - Privacy Policy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f5f6f8;
+            margin: 0;
+            padding: 30px 16px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+        }
+
+        h1, h2 { color: #263746; }
+
+        .meta {
+            color: #777;
+            font-size: 14px;
+        }
+
+        a { color: #1976d2; }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #888;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 22px; }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Privacy Policy</h1>
+
+    <p class="meta">
+        Application: ThermOculus<br>
+        Version: 1.0<br>
+        Effective date: December 27, 2026
+    </p>
+
+    <h2>1. Introduction</h2>
+    <p>
+        This Privacy Policy explains how ThermOculus
+        collects, processes, stores and protects user data.
+    </p>
+
+    <h2>2. Information We Process</h2>
+    <p>
+        The application processes thermal images,
+        facial landmarks and analysis results.
+    </p>
+
+    <h2>3. Data Storage</h2>
+    <p>[Describe actual local and remote storage practices.]</p>
+
+    <h2>4. Data Sharing</h2>
+    <p>[Describe whether data is shared with third parties.]</p>
+
+    <h2>5. Data Retention and Deletion</h2>
+    <p>[Explain how users can delete their stored data.]</p>
+
+    <h2>6. Contact</h2>
+    <p>
+        For privacy-related questions:
+        <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>
+    </p>
+
+    <hr>
+
+    <h2>Previous Versions</h2>
+    <ul>
+        <li><a href="v1.1.html">Privacy Policy – Version 1.1</a></li>
+        <li><a href="v1.0.html">Privacy Policy – Version 1.0</a></li>
+    </ul>
+
+    <footer>
+        ThermOculus Privacy Policy – Version 1.0
+    </footer>
+
+</div>
+</body>
+</html>
